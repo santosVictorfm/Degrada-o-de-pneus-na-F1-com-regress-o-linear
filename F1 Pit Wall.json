@@ -1,0 +1,123 @@
+{
+  "name": "F1 Pit Wall",
+  "dataColors": [
+    "#F2F2F2",
+    "#FFD12E",
+    "#E10600",
+    "#8A8D93",
+    "#4A4D55",
+    "#B3B6BC",
+    "#C4A000",
+    "#7A0400"
+  ],
+  "background": "#15151E",
+  "foreground": "#F2F2F2",
+  "tableAccent": "#E10600",
+  "good": "#F2F2F2",
+  "neutral": "#FFD12E",
+  "bad": "#E10600",
+  "maximum": "#E10600",
+  "center": "#8A8D93",
+  "minimum": "#2A2A36",
+  "textClasses": {
+    "title": {
+      "fontFace": "Bahnschrift",
+      "fontSize": 12,
+      "color": "#F2F2F2"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#B3B6BC"
+    },
+    "callout": {
+      "fontFace": "Bahnschrift",
+      "fontSize": 28,
+      "color": "#F2F2F2"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#F2F2F2"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#1E1E2A"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F2F2F2"
+              }
+            },
+            "fontFamily": "Bahnschrift",
+            "fontSize": 12
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#B3B6BC"
+              }
+            },
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#B3B6BC"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#2F2F3C"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#F2F2F2"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#15151E"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
